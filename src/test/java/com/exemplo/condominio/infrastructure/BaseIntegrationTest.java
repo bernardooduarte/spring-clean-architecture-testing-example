@@ -15,5 +15,7 @@ public abstract class BaseIntegrationTest {
         registry.add("spring.datasource.url", TestContainersConfiguration.postgres::getJdbcUrl);
         registry.add("spring.datasource.username", TestContainersConfiguration.postgres::getUsername);
         registry.add("spring.datasource.password", TestContainersConfiguration.postgres::getPassword);
+        // Fora de bancos embutidos, o Spring Boot não cria as tabelas sozinho.
+        registry.add("spring.jpa.hibernate.ddl-auto", () -> "create-drop");
     }
 }
