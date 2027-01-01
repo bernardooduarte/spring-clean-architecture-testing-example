@@ -52,7 +52,7 @@ A qualidade do código é garantida seguindo a **pirâmide de testes clássica**
 ## 🛠️ Tecnologias Utilizadas
 
 - **Java 23**
-- **Spring Boot 4.0.2**
+- **Spring Boot 4.0.11**
 - **Spring Data JPA**
 - **PostgreSQL** (via Docker nos testes de integração)
 - **Testcontainers**
